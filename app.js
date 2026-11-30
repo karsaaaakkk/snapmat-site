@@ -54,7 +54,7 @@
     ? document.createTextNode(part)
     : el("strong", part === "SnapMat" ? "abstract-brand" : "", part)));
   $("project-links").replaceChildren();
-  for (const [key, label, icon] of [["github", "GitHub", "github"], ["arxiv", "arXiv", "file-text"], ["code", "Code", "code-xml"]]) {
+  for (const [key, label, icon] of [["github", "GitHub", "github"], ["arxiv", "arXiv", "file-text"], ["code", "Code", "code-xml"], ["dataset", "Dataset", "database"]]) {
     const href = safeURL(data.links[key]);
     const node = el(href ? "a" : "span", "resource-link");
     const glyph = el("i"); glyph.dataset.lucide = icon;

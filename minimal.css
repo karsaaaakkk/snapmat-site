@@ -142,7 +142,7 @@ main>.section h2,#abstract h2,#method h2{font-size:34px;line-height:1.35;letter-
   .publication-header .authors { gap: 3px 13px; font-size: 16px; }
   .project-byline .affiliations { font-size: 15px; }
   .project-byline .venue { font-size: 17px; }
-  #project-links { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; max-width: 354px; margin-inline: auto; }
+  #project-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; max-width: 354px; margin-inline: auto; }
   #project-links .resource-link { min-height: 44px; padding: 5px; gap: 5px; font-size: 13px; }
   #project-links [aria-disabled=true] { display: grid; grid-template-columns: 16px auto; align-content: center; gap: 0 5px; }
   #project-links small { grid-column: 1 / -1; font-size: 10px; line-height: 1.2; }
