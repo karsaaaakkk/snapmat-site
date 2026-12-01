@@ -37,7 +37,7 @@
     return url.href;
   };
   $("project-title").querySelector("img").alt = data.title;
-  document.title = `${data.title} · 项目展示`;
+  document.title = `${data.title} | Native-Resolution Video Matting`;
   $("project-subtitle").textContent = data.subtitle;
   $("authors").replaceChildren(...data.authors.split(" · ").map(author => {
     const marker = author.match(/[*†]+$/)?.[0] || "";
